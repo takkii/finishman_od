@@ -1,0 +1,20 @@
+{
+  "name": "finishman_od",
+  "version": "2.0.0",
+  "description": "OverDriveプロジェクトに取り込むために試験的に検証する。",
+  "main": "magic.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "json",
+    "api",
+    "backend"
+  ],
+  "author": "Takayuki Kamiyama",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^24.29.1",
+    "node-fetch": "^3.3.2"
+  }
+}
